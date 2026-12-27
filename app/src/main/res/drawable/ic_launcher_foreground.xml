@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Лампочка (иконка приложения LampSmart Pro v3) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M54,28c-11,0 -20,9 -20,20c0,7 4,14 9,18v6h22v-6c5,-4 9,-11 9,-18C74,37 65,28 54,28z" />
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M43,74h22v4h-22z M45,80h18v4h-18z" />
+</vector>
